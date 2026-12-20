@@ -15,6 +15,8 @@ I am currently a third-year Ph.D. student in the Department of Mathematics at <a
 
 {% include_relative _includes/teaching.md %}
 
+{% include_relative _includes/talks.md %}
+
 {% include_relative _includes/contact.md %}
 
 
