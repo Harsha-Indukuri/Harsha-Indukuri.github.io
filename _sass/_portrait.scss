@@ -7,14 +7,14 @@ header .portrait {
   overflow: hidden;
   margin: 15px 0;
 
-  // Keep the cloud visible in a 960px square starting at (224, 48).
+  // Use the full photo height and leave room for the cloud on the right.
   img {
     position: absolute;
-    width: 166.6667%;
+    width: 133.3333%;
     max-width: none;
     height: auto;
-    left: -23.3333%;
-    top: -5%;
+    left: -10%;
+    top: 0;
   }
 }
 
