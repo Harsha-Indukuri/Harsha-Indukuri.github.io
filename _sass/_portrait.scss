@@ -1,0 +1,23 @@
+header .portrait {
+  display: inline-block;
+  position: relative;
+  width: 202px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  margin: 15px 0;
+
+  // Center the off-axis subject while keeping the mountain ridge in view.
+  img {
+    position: absolute;
+    width: 180%;
+    max-width: none;
+    height: auto;
+    left: -4%;
+    top: -23%;
+  }
+}
+
+@media (max-width: 960px) {
+  header .portrait { width: 150px; }
+}
