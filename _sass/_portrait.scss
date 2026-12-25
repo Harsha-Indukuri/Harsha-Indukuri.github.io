@@ -1,23 +1,23 @@
 header .portrait {
   display: inline-block;
   position: relative;
-  width: 202px;
+  width: 230px;
   max-width: 100%;
-  aspect-ratio: 1;
+  &::before { content: ""; display: block; padding-top: 100%; }
   overflow: hidden;
   margin: 15px 0;
 
-  // Frame the face and shoulders in the 308px square at (326, 577).
+  // Include the ridge and trees in a 620px square starting at (170, 340).
   img {
     position: absolute;
-    width: 519.48%;
+    width: 258.065%;
     max-width: none;
     height: auto;
-    left: -105.84%;
-    top: -187.34%;
+    left: -27.419%;
+    top: -54.839%;
   }
 }
 
 @media (max-width: 960px) {
-  header .portrait { width: 150px; }
+  header .portrait { width: 190px; }
 }
