@@ -7,14 +7,14 @@ header .portrait {
   overflow: hidden;
   margin: 15px 0;
 
-  // Include the ridge and trees in a 800px square starting at (80, 192).
+  // Keep the cloud visible in a 960px square starting at (224, 48).
   img {
     position: absolute;
-    width: 200%;
+    width: 166.6667%;
     max-width: none;
     height: auto;
-    left: -10%;
-    top: -24%;
+    left: -23.3333%;
+    top: -5%;
   }
 }
 
@@ -27,19 +27,19 @@ header .portrait {
     --photo: clamp(340px, 35vw, 400px);
     display: grid;
     width: 94vw; max-width: 1120px;
-    grid-template-columns: minmax(0, 1fr) var(--photo);
+    grid-template-columns: var(--photo) minmax(0, 1fr);
     column-gap: 6%;
     align-items: start;
   }
 
   section {
-    grid-area: 1 / 1;
+    grid-area: 1 / 2;
     width: auto;
     overflow-wrap: anywhere;
   }
 
   header {
-    grid-area: 1 / 2;
+    grid-area: 1 / 1;
     position: sticky;
     width: auto;
     padding: 0;
