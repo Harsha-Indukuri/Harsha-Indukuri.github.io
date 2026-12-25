@@ -7,14 +7,14 @@ header .portrait {
   overflow: hidden;
   margin: 15px 0;
 
-  // Center the off-axis subject while keeping the mountain ridge in view.
+  // Frame the face and shoulders in the 308px square at (326, 577).
   img {
     position: absolute;
-    width: 180%;
+    width: 519.48%;
     max-width: none;
     height: auto;
-    left: -4%;
-    top: -23%;
+    left: -105.84%;
+    top: -187.34%;
   }
 }
 
