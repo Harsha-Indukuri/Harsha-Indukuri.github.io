@@ -1,7 +1,7 @@
 header .portrait {
   display: inline-block;
   position: relative;
-  width: 300px;
+  width: 100%;
   max-width: 100%;
   &::before { content: ""; display: block; padding-top: 100%; }
   overflow: hidden;
@@ -19,18 +19,38 @@ header .portrait {
 }
 
 @media (max-width: 960px) {
-  header .portrait { width: 260px; }
+  header .portrait { width: 320px; }
 }
 
 @media screen and (min-width: 961px) {
-  header, footer { width: 270px; }
+  .wrapper {
+    --photo: clamp(340px, 35vw, 400px);
+    display: grid;
+    width: 94vw; max-width: 1120px;
+    grid-template-columns: minmax(0, 1fr) var(--photo);
+    column-gap: 6%;
+    align-items: start;
+  }
+
+  section {
+    grid-area: 1 / 1;
+    width: auto;
+    overflow-wrap: anywhere;
+  }
+
+  header {
+    grid-area: 1 / 2;
+    position: sticky;
+    width: auto;
+    padding: 0;
+    // Center the photo, reserving space below for contact details.
+    top: unquote("max(0px, min(50vh - var(--photo) / 2, 100vh - var(--photo) - 230px))");
+  }
+
+  header .portrait { display: block; margin: 0 auto 20px; }
+  footer { display: none; }
 }
 
-@media screen and (min-width: 1060px) {
-  .wrapper { width: 1010px; }
-  header, footer { width: 300px; }
-}
-
-@media screen and (min-width: 961px) and (max-height: 760px) {
-  header { position: static; }
+@media screen and (min-width: 961px) and (max-height: 630px) {
+  header { position: static; margin-top: 24px; }
 }
